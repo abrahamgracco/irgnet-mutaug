@@ -1,5 +1,5 @@
 function Home() {
-  return <h1>move from here to there</h1>;
+  return <h1>preperrs</h1>;
 }
 
 export default Home;
